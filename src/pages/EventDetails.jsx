@@ -4,7 +4,7 @@ import Header from "../components/Header"
 const EventDetails = () => {
 
     const { uID } = useParams()
-    const { data, error, loading, fetchData } = useFetch(`https://meetup-app-backend-ochre.vercel.app/events/${uID}`)
+    const { data, error, loading, fetchData } = useFetch(`https://meetup-app-backend-dusky.vercel.app/events/${uID}`)
 
 
     // console.log(data[0]&&data[0].dressCode)

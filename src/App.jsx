@@ -5,7 +5,7 @@ import {Link} from "react-router-dom";
 
 export default function App() {
   let eventDisplay
-  const { data, error, loading, fetchData } = useFetch("https://meetup-app-backend-ochre.vercel.app/meetups")
+  const { data, error, loading, fetchData } = useFetch("https://meetup-app-backend-dusky.vercel.app/events")
 
   const [EventType,udpateEventType]= useState("all")
   const [query, setQuery] = useState("");
