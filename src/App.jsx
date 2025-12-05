@@ -24,13 +24,13 @@ export default function App() {
 
   }else{
 
-    eventDisplay = data?data.filter(d=>d.eventType!=EventType):"" 
+    eventDisplay = data?data.filter(d=>d.eventType==EventType):"" 
 
   }
 
   if(query!=""){
 
-    eventDisplay = data?data.filter(d=>d.eventName.toLowerCase()==query.toLowerCase()||d.eventTags.includes(query)):"" 
+    eventDisplay = data?data.filter(d=>d.eventName.toLowerCase().includes(query.toLowerCase())||d.eventTags.includes(query.toLocaleLowerCase())):"" 
     // console.log(eventDisplay)
   }
 
@@ -62,9 +62,16 @@ export default function App() {
         </div>
       </div>
 
+      <div className="mx-4">
 
-      {loading && <p>Loading...</p>}
+      {loading && <p className="fs-5 text">Loading...</p>}
       {error && <p>Error while loading data</p>}
+
+
+      </div>
+
+
+<div className="justify-content-center d-block mx-auto">
 
       <div className="row row-cols-1 row-cols-md-3 g-4 p-4">
 
@@ -89,7 +96,7 @@ export default function App() {
 
       </div>
 
-
+</div>
 
     </>
 

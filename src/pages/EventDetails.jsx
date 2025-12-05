@@ -22,14 +22,9 @@ const EventDetails = () => {
                     Hosted By: <strong>{event.hostName}</strong>
                 </p>
 
-                <div className="row">
+                <div className="row ">
                     <div className="col-md-8">
-                        <img
-                            src={event.eventImg}
-                            alt={event.eventName}
-                            className="img-fluid rounded mb-4"
-                            width={300}
-                        />
+                        <img src={event.eventImg} alt={event.eventName} className="img-fluid rounded mb-4 d-block mx-auto mx-md-0" width={300} />
 
                         <h4 className="mb-2">Details:</h4>
                         <p>{event.eventDetails}</p>
@@ -53,7 +48,7 @@ const EventDetails = () => {
                         </div>
                     </div>
 
-                    <div className="col-md-4">
+                    <div className="col-md-4 my-4">
                         <div className="card mb-3">
                             <div className="card-body">
                                 <p className="mb-2">{event.eventDayAndTime}</p>
@@ -68,8 +63,8 @@ const EventDetails = () => {
                         <div className="d-flex flex-wrap gap-2 mb-3">
                             {event.speaker &&
                                 event.speaker.map(sp => (
-                                    <div key={sp.name} className="card p-2 flex-grow-1">
-                                        <div className="d-flex align-items-center">
+                                    <div key={sp.name} className="card p-2 flex-grow-2 text-center">
+                                        <div className="align-items-center">
                                             <img
                                                 src={sp.image}
                                                 alt={sp.name}
